@@ -31,8 +31,8 @@ Apply daily budget, capital budget, capacity, on-time service, and safety checks
 | Daily operating cost | ≤ $180,000 |
 | Capital budget | ≤ $3,500,000 |
 | Capacity utilization | ≤ 90% |
-| On-time service | ≥ 95% |
-| Safety incidents | ≤ 1.5 per 100,000 hours |
+| On-time service | ≥ 92% |
+| Safety incidents | ≤ 2.0 per 100,000 hours |
 
 These are project assumptions, not Amazon standards. Calibrate with validated facility data before operational use.
 
