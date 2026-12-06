@@ -1,0 +1,19 @@
+AMAZON WAREHOUSE OPTIMIZATION — EXECUTIVE RECOMMENDATION
+
+RECOMMENDED ACTION
+Use the balanced DecisionAgent strategy as the default planning lens. Pilot its selected feasible scenario in a controlled facility before scaling. The notebook prints the selected scenario and metrics.
+
+EXPECTED OUTCOMES
+Identify non-dominated choices across daily cost, delivery time, and throughput, then remove options that breach budget, capital, capacity, service, or safety limits.
+
+REASONING
+A mathematically efficient option is not automatically practical. Constraint filtering separates feasibility from tradeoffs. Balanced scoring avoids allowing one objective to dominate; equity gives added weight to safety and employee training.
+
+ALTERNATIVES
+Cost-priority for budget pressure; speed-priority for delivery urgency; equity when safety and training deserve more weight.
+
+TRADEOFFS AND RISKS
+Lower cost can mean slower delivery. Higher automation can improve modeled throughput but require capital and training. High utilization can increase congestion. All records are synthetic and thresholds are illustrative, not Amazon policies. This model does not predict actual Amazon results. Validate assumptions and run a controlled pilot.
+
+BUSINESS CONTEXT
+Amazon's 2025 Form 10-K reports fulfillment expense of $109.074B in 2025 versus $98.505B in 2024. Amazon's September 2026 announcement describes a planned Indiana facility intended to produce equipment for its fulfillment and robotics network. These facts motivate the topic but do not validate the synthetic data.
