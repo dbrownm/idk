@@ -12,4 +12,4 @@ scenario_id: unique ID; daily_orders: modeled daily orders; automation_level: au
 3. Amazon Q3 2026 Form 10-Q: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm — recent operating expense context.
 
 ## Constraint rationale
-All thresholds are illustrative classroom assumptions, not Amazon standards. Daily cost ≤ $180,000 sets a budget envelope; capex ≤ $3.5M caps investment; capacity ≤ 90% reserves operating headroom; on-time service ≥ 95% sets a customer-service floor; safety incidents ≤ 1.5 per 100,000 hours sets a modeled safety ceiling. Calibrate using validated facility data and qualified safety guidance before real use.
+All thresholds are illustrative classroom assumptions, not Amazon standards. Daily cost ≤ $180,000 sets a budget envelope; capex ≤ $3.5M caps investment; capacity ≤ 90% reserves operating headroom; on-time service ≥ 92% sets a customer-service floor; safety incidents ≤ 2.0 per 100,000 hours sets a modeled safety ceiling. Calibrate using validated facility data and qualified safety guidance before real use.
